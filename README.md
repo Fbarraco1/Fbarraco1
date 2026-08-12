@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Técnico en Programación (UTN). Desarrollé el sistema web completo de una obra social real, de punta a punta.
+  Técnico en Programación (UTN). Desarrollé el sistema web completo de una obra social.
 </p>
 
 ---
